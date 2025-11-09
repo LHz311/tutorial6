@@ -1,0 +1,103 @@
+INFO - import data from transactions1.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=188.0, date=Sun Jun 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Harvey Norman, amount=20.0, date=Tue Jun 12 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=BP, amount=90.0, date=Fri Jun 15 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions2.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=230.0, date=Tue May 01 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Briscoes, amount=10.0, date=Thu May 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Warehouse, amount=20.0, date=Fri May 04 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=240.0, date=Sun May 06 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions3.csv
+DEBUG - imported transaction Purchase [retailer=Wet Pets, amount=42.0, date=Sun May 13 00:00:00 GMT+08:00 2018]
+ERROR - cannot parse date from string - please check whether syntax is correct: Animates,4,13/5/2018
+java.text.ParseException: Unparseable date: "13/5/2018"
+	at java.base/java.text.DateFormat.parse(DateFormat.java:427)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:85)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:44)
+INFO - import data from transactions4.csv
+WARN - file transactions4.csv does not exist - skip
+java.io.FileNotFoundException: transactions4.csv (系统找不到指定的文件。)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileReader.<init>(FileReader.java:75)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:79)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:45)
+INFO - import data from transactions1.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=188.0, date=Sun Jun 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Harvey Norman, amount=20.0, date=Tue Jun 12 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=BP, amount=90.0, date=Fri Jun 15 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions2.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=230.0, date=Tue May 01 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Briscoes, amount=10.0, date=Thu May 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Warehouse, amount=20.0, date=Fri May 04 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=240.0, date=Sun May 06 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions3.csv
+DEBUG - imported transaction Purchase [retailer=Wet Pets, amount=42.0, date=Sun May 13 00:00:00 GMT+08:00 2018]
+ERROR - cannot parse date from string: Animates,4,13/5/2018
+java.text.ParseException: Unparseable date: "13/5/2018"
+	at java.base/java.text.DateFormat.parse(DateFormat.java:427)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:69)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:34)
+INFO - import data from transactions4.csv
+WARN - file transactions4.csv does not exist - skip
+java.io.FileNotFoundException: transactions4.csv (系统找不到指定的文件。)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at java.base/java.io.FileReader.<init>(FileReader.java:60)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:63)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:35)
+INFO - import data from transactions1.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=188.0, date=Sun Jun 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Harvey Norman, amount=20.0, date=Tue Jun 12 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=BP, amount=90.0, date=Fri Jun 15 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions2.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=230.0, date=Tue May 01 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Briscoes, amount=10.0, date=Thu May 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Warehouse, amount=20.0, date=Fri May 04 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=240.0, date=Sun May 06 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions3.csv
+DEBUG - imported transaction Purchase [retailer=Wet Pets, amount=42.0, date=Sun May 13 00:00:00 GMT+08:00 2018]
+ERROR - cannot parse date from string: Animates,4,13/5/2018
+java.text.ParseException: Unparseable date: "13/5/2018"
+	at java.base/java.text.DateFormat.parse(DateFormat.java:427)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:69)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:34)
+INFO - import data from transactions4.csv
+WARN - file transactions4.csv does not exist - skip
+java.io.FileNotFoundException: transactions4.csv (系统找不到指定的文件。)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at java.base/java.io.FileReader.<init>(FileReader.java:60)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:63)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:35)
+INFO - import data from transactions1.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=188.0, date=Sun Jun 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Harvey Norman, amount=20.0, date=Tue Jun 12 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=BP, amount=90.0, date=Fri Jun 15 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions2.csv
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=230.0, date=Tue May 01 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Briscoes, amount=10.0, date=Thu May 03 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Warehouse, amount=20.0, date=Fri May 04 00:00:00 GMT+08:00 2018]
+DEBUG - imported transaction Purchase [retailer=Pack and Save, amount=240.0, date=Sun May 06 00:00:00 GMT+08:00 2018]
+INFO - import data from transactions3.csv
+DEBUG - imported transaction Purchase [retailer=Wet Pets, amount=42.0, date=Sun May 13 00:00:00 GMT+08:00 2018]
+ERROR - cannot parse date from string: Animates,4,13/5/2018
+java.text.ParseException: Unparseable date: "13/5/2018"
+	at java.base/java.text.DateFormat.parse(DateFormat.java:427)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:69)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:34)
+INFO - import data from transactions4.csv
+WARN - file transactions4.csv does not exist - skip
+java.io.FileNotFoundException: transactions4.csv (系统找不到指定的文件。)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at java.base/java.io.FileReader.<init>(FileReader.java:60)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:63)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:35)
